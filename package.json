@@ -1,0 +1,7 @@
+{
+  "name": "sonora-muse-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Restricted CORS proxy for SONORA and Muse",
+  "engines": { "node": ">=20" }
+}
